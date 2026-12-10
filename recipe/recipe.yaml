@@ -1,5 +1,5 @@
 context:
-  version: "0.40.0"
+  version: "0.40.1"
 
 package:
   name: apm-cli
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/a/apm-cli/apm_cli-${{ version }}.tar.gz
-  sha256: 50b816906c13cc0c316d1dfd3e3ac953f871f65020c22ca7d91b19e147393631
+  sha256: 85887397afcce82a1fa3b40075f9044e7d7c72373cf4fd71e761a690ddc3891e
   patches:
     - update-policy.patch
 
